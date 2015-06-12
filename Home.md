@@ -11,7 +11,6 @@ Source Server         : 本机
 Source Server Version : 50621
 Source Host           : localhost:3306
 Source Database       : acgcard
-
 Target Server Type    : MYSQL
 Target Server Version : 50621
 File Encoding         : 65001
